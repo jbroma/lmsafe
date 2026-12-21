@@ -3,6 +3,31 @@
 Release Please collects notable changes from Conventional Commits. Versions follow
 [Semantic Versioning](https://semver.org/).
 
+## [0.4.0](https://github.com/Nsttt/lmsafe/compare/v0.3.0...v0.4.0) (2026-12-21)
+
+
+### Features
+
+* **server:** attach memory estimates to model details and store the operator's VRAM ([30a960b](https://github.com/Nsttt/lmsafe/commit/30a960b6e16ea94ccadd2918159a0001f11677cb))
+* **server:** cap download bandwidth with a weekly schedule ([c7e066e](https://github.com/Nsttt/lmsafe/commit/c7e066e984bae2ee44830e517bc7aa8a7dc04f26))
+* **server:** send update, download and failure notifications to a webhook, ntfy or Apprise ([b98e112](https://github.com/Nsttt/lmsafe/commit/b98e11255695ed13ab822bcac8b117a4d3056c24))
+* **server:** stage archive updates and commit them all at once ([5e0614c](https://github.com/Nsttt/lmsafe/commit/5e0614c211319e96c5893e9be32df78f0755df19))
+* **shared:** add the notification settings contract and webhook payload ([9696edf](https://github.com/Nsttt/lmsafe/commit/9696edf923cda0dcd5b96b02c6f932006d4d4536))
+* **shared:** estimate the memory a model needs to run ([9f3452c](https://github.com/Nsttt/lmsafe/commit/9f3452c21c00363a4f4bd29e04dae294c5517cfb))
+* **web:** add a Notifications section to Settings ([975ab89](https://github.com/Nsttt/lmsafe/commit/975ab89e63dd74468a6c4782942088f6ebb1ec03))
+* **web:** edit the bandwidth schedule and show the limit in force ([5bd3df3](https://github.com/Nsttt/lmsafe/commit/5bd3df3ad14a6b4f051ad50e3e434cf1116a7f78))
+* **web:** show memory estimates, GGUF quant fits and a GPU memory setting ([0f008ab](https://github.com/Nsttt/lmsafe/commit/0f008abfb54985caf9a66e78f8ece468361e4e81))
+* **web:** show updates in progress with resume and discard ([b96bc24](https://github.com/Nsttt/lmsafe/commit/b96bc24b9e77cfacaac3ec9cfab9ba3098198392))
+
+
+### Bug Fixes
+
+* **server:** check base64 query values and scrub receiver reason phrases in notifications ([52acb7a](https://github.com/Nsttt/lmsafe/commit/52acb7a7ccb0643b3579303e7b68a8d93fb87b96))
+* **server:** check free space before an update deletes anything ([96ae853](https://github.com/Nsttt/lmsafe/commit/96ae853c40a4b7a827b58fb3362f349518ce6bbd))
+* **server:** decode each escape run on its own when checking notification URLs ([59cc01c](https://github.com/Nsttt/lmsafe/commit/59cc01c23033a7a4d88f6e0f25c6fb5d9d6cfdc7))
+* **server:** decode notification URL escapes like a query parser when checking for credentials ([1d7c37c](https://github.com/Nsttt/lmsafe/commit/1d7c37cd88093233d9901c7123e82419cfaaa0c3))
+* **server:** redact notification fields before serializing and check URLs as fetch sends them ([9d519ab](https://github.com/Nsttt/lmsafe/commit/9d519ab589a2a2c1109db82547eb9021e3968613))
+
 ## [0.3.0](https://github.com/Nsttt/lmsafe/compare/v0.2.0...v0.3.0) (2026-12-20)
 
 
